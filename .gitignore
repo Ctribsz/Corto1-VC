@@ -1,0 +1,18 @@
+# Dataset
+mango_dataset/
+
+# Pesos del modelo entrenado
+*.pth
+*.pt
+
+# Outputs de entrenamiento
+training_curves.png
+confusion_matrix.png
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
